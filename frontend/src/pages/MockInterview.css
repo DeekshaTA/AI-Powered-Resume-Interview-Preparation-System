@@ -1,0 +1,166 @@
+.mock-interview h1 {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 36px;
+}
+
+.intro-card {
+  background: white;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.intro-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intro-content h2 {
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.intro-content p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.intro-content .file-upload-box {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.feature .icon {
+  font-size: 24px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.question-content {
+  padding: 20px;
+}
+
+.question-text {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.answer-input {
+  width: 100%;
+  min-height: 200px;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  margin-bottom: 20px;
+}
+
+.answer-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.question-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.question-actions .button {
+  flex: 1;
+  max-width: 200px;
+}
+
+.report {
+  padding: 20px;
+}
+
+.report-score {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.report-score h3 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.report-section {
+  margin: 20px 0;
+}
+
+.report-section h4 {
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.report-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.report-section li {
+  padding: 10px;
+  margin: 5px 0;
+  background: #f5f5f5;
+  border-radius: 5px;
+  border-left: 3px solid #667eea;
+}
+
+@media (max-width: 768px) {
+  .features-list {
+    grid-template-columns: 1fr;
+  }
+
+  .question-actions {
+    flex-direction: column;
+  }
+
+  .question-actions .button {
+    max-width: 100%;
+  }
+}

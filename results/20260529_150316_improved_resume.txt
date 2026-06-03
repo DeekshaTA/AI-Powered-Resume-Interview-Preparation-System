@@ -1,0 +1,167 @@
+original_resume:
+PDF Document (2 pages):
+
+--- Page 1 ---
+Deeksha T A
++91-9880054996 | deeksha.1si22cs050@gmail.com | linkedin.com/in/deeksha-ta-183b40266 | github.com/DeekshaTA
+Computer Science undergraduate interested in software engineering, data systems and problem solving. Skilled in
+Python, Java and modern web technologies with hands-on experience building practical applications. Currently
+gaining industry exposure as a Technology Apprentice at Morgan Stanley while strengthening problem-solving
+abilities through Data Structures and Algorithms. Exploring AI-powered application development using OpenAI
+APIs.
+EXPERIENCE
+Morgan Stanley Present
+Technology Apprentice
+AI-Based Data Quality Rule Recommender
+• Developed an AI-powered system using OpenAI APIs to automatically recommend data quality rules from table
+metadata, column metadata, taxonomy documents and sample datasets.
+• Built intelligent rule generation workflows to analyze enterprise data patterns and suggest appropriate validation
+rules.
+• Integrated Snowflake-based validation pipelines to test generated rules before deployment.
+• Reduced manual effort involved in enterprise data quality rule creation and improved rule coverage.
+• Tech Stack: Python, OpenAI API, SQL, Snowflake
+AI-Based Data Lineage Analyzer
+• Developed an AI-assisted lineage analysis solution to identify relationships and dependencies across enterprise
+datasets.
+• Worked on multi-table lineage analysis across ingestion, curation and distribution layers to support advanced
+data quality validations.
+• Explored graph-based relationship modeling using Neo4j for dependency tracking and lineage visualization.
+• Enabled recommendation of lineage-aware and cross-table data quality rules.
+• Tech Stack: Python, Neo4j, Snowflake, SQL , OpenAI API
+AI-Based Data Quality Result Summarizer
+• Built an AI-powered summarization system to analyze data quality execution results and generate concise issue
+summaries.
+• Automated interpretation of validation outputs to provide insights, anomaly summaries and improvement
+recommendations.
+• Improved debugging and monitoring workflows by converting complex DQ outputs into readable summaries.
+• Tech Stack: Python, OpenAI API, SQL
+EDUCATION
+Siddaganga Institute of Technology, Tumkur 2022 – 2026
+B.E. Computer Science and Engineering CGPA: 8.40
+SSPU, Tiptur 2020 – 2022
+Pre-University Education Percentage: 94.8
+Kalpataru Central School 2010 – 2020
+CBSE Board Percentage: 84
+
+--- Page 2 ---
+TECHNICAL SKILLS
+• Programming Languages: Java, Python, C
+• Web Development: HTML, CSS, JavaScript, Node.js, Express.js, EJS
+• Databases: SQL, PostgreSQL, Snowflake, Neo4j
+• Data Science Analytics: Pandas, Data Processing, Data Analysis
+• Core Competencies: Data Structures and Algorithms, DBMS
+• Tools Technologies: Git, Unix, OpenAI API, VS Code
+PROJECTS
+AI SQL Assistant
+• Developed an AI-powered assistant to convert natural language into optimized SQL queries using schema-aware
+query generation.
+• Implemented SQL validation, explanation and query optimization features for enterprise datasets and
+Snowflake-based workflows.
+• Tech Stack: Python, OpenAI API, SQL, Snowflake, Streamlit
+Voice Controlled Mouse
+• Developed a voice-controlled mouse system enabling hands-free cursor movement and click operations using
+speech recognition.
+• Integrated voice command processing for system navigation and automation.
+• Tech Stack: Python, SpeechRecognition, PyAudio, PyAutoGUI
+SkillConnect - Project Collaboration Platform
+• Developed a collaboration platform connecting project owners with skilled professionals based on required skills
+and budgets.
+• Implemented user profiles, project posting and skill-based matching functionalities.
+• Tech Stack: JavaScript, React
+ACHIEVEMENTS
+• Solved 200+ problems on LeetCode
+• Earned the 100 Days Badge (2024) on LeetCode
+CO-CURRICULAR ACTIVITIES
+• Member of Decoders Coding Club
+• Participated and volunteered in coding events within and outside the college
+
+
+
+improved_resume:
+PDF Document (2 pages):
+
+--- Page 1 ---
+Deeksha T A
++91-9880054996 | deeksha.1si22cs050@gmail.com | linkedin.com/in/deeksha-ta-183b40266 | github.com/DeekshaTA
+Computer Science undergraduate interested in software engineering, data systems and problem solving. Skilled in
+Python, Java and modern web technologies with hands-on experience building practical applications. Currently
+gaining industry exposure as a Technology Apprentice at Morgan Stanley while strengthening problem-solving
+abilities through Data Structures and Algorithms. Exploring AI-powered application development using OpenAI
+APIs.
+EXPERIENCE
+Morgan Stanley Present
+Technology Apprentice
+AI-Based Data Quality Rule Recommender
+• Developed an AI-powered system using OpenAI APIs to automatically recommend data quality rules from table
+metadata, column metadata, taxonomy documents and sample datasets.
+• Built intelligent rule generation workflows to analyze enterprise data patterns and suggest appropriate validation
+rules.
+• Integrated Snowflake-based validation pipelines to test generated rules before deployment.
+• Reduced manual effort involved in enterprise data quality rule creation and improved rule coverage.
+• Tech Stack: Python, OpenAI API, SQL, Snowflake
+AI-Based Data Lineage Analyzer
+• Developed an AI-assisted lineage analysis solution to identify relationships and dependencies across enterprise
+datasets.
+• Worked on multi-table lineage analysis across ingestion, curation and distribution layers to support advanced
+data quality validations.
+• Explored graph-based relationship modeling using Neo4j for dependency tracking and lineage visualization.
+• Enabled recommendation of lineage-aware and cross-table data quality rules.
+• Tech Stack: Python, Neo4j, Snowflake, SQL , OpenAI API
+AI-Based Data Quality Result Summarizer
+• Built an AI-powered summarization system to analyze data quality execution results and generate concise issue
+summaries.
+• Automated interpretation of validation outputs to provide insights, anomaly summaries and improvement
+recommendations.
+• Improved debugging and monitoring workflows by converting complex DQ outputs into readable summaries.
+• Tech Stack: Python, OpenAI API, SQL
+EDUCATION
+Siddaganga Institute of Technology, Tumkur 2022 – 2026
+B.E. Computer Science and Engineering CGPA: 8.40
+SSPU, Tiptur 2020 – 2022
+Pre-University Education Percentage: 94.8
+Kalpataru Central School 2010 – 2020
+CBSE Board Percentage: 84
+
+--- Page 2 ---
+TECHNICAL SKILLS
+• Programming Languages: Java, Python, C
+• Web Development: HTML, CSS, JavaScript, Node.js, Express.js, EJS
+• Databases: SQL, PostgreSQL, Snowflake, Neo4j
+• Data Science Analytics: Pandas, Data Processing, Data Analysis
+• Core Competencies: Data Structures and Algorithms, DBMS
+• Tools Technologies: Git, Unix, OpenAI API, VS Code
+PROJECTS
+AI SQL Assistant
+• Developed an AI-powered assistant to convert natural language into optimized SQL queries using schema-aware
+query generation.
+• Implemented SQL validation, explanation and query optimization features for enterprise datasets and
+Snowflake-based workflows.
+• Tech Stack: Python, OpenAI API, SQL, Snowflake, Streamlit
+Voice Controlled Mouse
+• Developed a voice-controlled mouse system enabling hands-free cursor movement and click operations using
+speech recognition.
+• Integrated voice command processing for system navigation and automation.
+• Tech Stack: Python, SpeechRecognition, PyAudio, PyAutoGUI
+SkillConnect - Project Collaboration Platform
+• Developed a collaboration platform connecting project owners with skilled professionals based on required skills
+and budgets.
+• Implemented user profiles, project posting and skill-based matching functionalities.
+• Tech Stack: JavaScript, React
+ACHIEVEMENTS
+• Solved 200+ problems on LeetCode
+• Earned the 100 Days Badge (2024) on LeetCode
+CO-CURRICULAR ACTIVITIES
+• Member of Decoders Coding Club
+• Participated and volunteered in coding events within and outside the college
+
+
+
+accepted_improvements:
+[{'category': 'Skills', 'current': 'Basic understanding of Python for data analysis', 'suggested': 'Advanced knowledge of Python for data analysis, including Pandas, NumPy, and Matplotlib', 'priority': 'high', 'reason': 'To work with large datasets and perform complex data analysis tasks', 'accepted': True}, {'category': 'Tools', 'current': 'No experience with Power BI or Tableau', 'suggested': 'Familiarity with Power BI or Tableau for data visualization and dashboard creation', 'priority': 'medium', 'reason': 'To create interactive and informative dashboards for business stakeholders', 'accepted': True}]
+
+total_improvements:
+3
+
+total_accepted:
+2
+

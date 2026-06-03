@@ -1,0 +1,1056 @@
+[
+  {
+    "timestamp": "2026-05-29T08:30:50.431381",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:30:50.472861",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:30:50.486012",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:30:50.491118",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:31:09.265629",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4630,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:31:09.271861",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:12.709092",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:12.711989",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:12.721771",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:12.726194",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:30.882466",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4630,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:44:30.889876",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:51:25.320508",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:51:25.325429",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:51:25.341326",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6558,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:51:25.345132",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:54:54.808462",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4630,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:54:54.814521",
+    "activity": "api_error",
+    "data": {
+      "error": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T08:59:15.924763",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4642,
+      "model": "mixtral-8x7b-32768"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T08:59:15.933517",
+    "activity": "api_error",
+    "data": {
+      "error": "Error calling Groq API: 'Groq' object has no attribute 'messages'",
+      "code": "API_ERROR",
+      "details": "'Groq' object has no attribute 'messages'"
+    },
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-05-29T09:06:27.434134",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4642,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:06:29.291241",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1565,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T09:06:51.592677",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:06:53.077361",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1393,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T09:07:05.991489",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:07:07.639639",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1302,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T09:10:11.784614",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:10:15.343493",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1239,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T09:11:02.845991",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:11:08.019487",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1312,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T09:14:55.491723",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T09:14:57.181493",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1286,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-29T15:02:54.579490",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6295,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-29T15:02:56.678049",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1455,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T10:41:03.245010",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4984,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T10:41:24.791742",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1753,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T11:32:56.345997",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4984,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T11:32:59.344900",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2077,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T11:33:18.335279",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6637,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T11:33:19.850168",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1341,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T11:36:03.240789",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 666,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T11:36:05.460280",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2132,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T11:51:12.648583",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4922,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T11:51:15.122768",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3325,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T11:51:15.169806",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T11:51:17.582586",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2126,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-05-31T12:08:41.485982",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4922,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-05-31T12:08:45.246428",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4120,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:24:42.424764",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6176,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:24:44.223445",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1374,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:25:19.584429",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:25:21.231216",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1722,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:03.480918",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:05.309763",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3637,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:26.471616",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:28.518417",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4291,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:28.524471",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:26:30.249154",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2582,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:29:24.799692",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6176,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:29:34.429159",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1403,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:30:29.953708",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:30:34.074825",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1125,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:08.393774",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:11.559903",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3733,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:18.958564",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:20.805464",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4088,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:20.818148",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:32:22.214628",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2027,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:34:45.799249",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:34:48.999025",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:34:53.165518",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3374,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:34:54.525658",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4291,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:34:54.540970",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:35:00.729697",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2537,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:36:45.878902",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:36:47.832512",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1552,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:00.133337",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4642,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:01.513556",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1644,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:17.441482",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4642,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:19.401518",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1656,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:34.183270",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6176,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:35.503583",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1379,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:55.594600",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:37:57.206267",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1566,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:38:00.671535",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:38:01.869498",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1698,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:38:13.133494",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4642,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:38:14.355562",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1302,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:39.710784",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:41.722236",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:42.061006",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4416,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:43.283802",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3729,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:43.296695",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:44.852010",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2490,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:57.450827",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 750,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:39:58.432732",
+    "activity": "api_response",
+    "data": {
+      "response_length": 756,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:03.394438",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 746,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:04.083160",
+    "activity": "api_response",
+    "data": {
+      "response_length": 694,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:09.861740",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 745,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:11.334780",
+    "activity": "api_response",
+    "data": {
+      "response_length": 847,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:16.727574",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 729,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:17.987222",
+    "activity": "api_response",
+    "data": {
+      "response_length": 956,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:22.498213",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 3913,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T05:40:24.107011",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2091,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:23.405044",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:25.378819",
+    "activity": "api_response",
+    "data": {
+      "response_length": 4088,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:30.282960",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4461,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:31.797775",
+    "activity": "api_response",
+    "data": {
+      "response_length": 3921,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:31.810166",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 1110,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:33.262438",
+    "activity": "api_response",
+    "data": {
+      "response_length": 2115,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:47.296347",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 749,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:48.301717",
+    "activity": "api_response",
+    "data": {
+      "response_length": 809,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:56.400522",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 746,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:47:57.350237",
+    "activity": "api_response",
+    "data": {
+      "response_length": 914,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:48:09.244400",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 4523,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:48:10.478545",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1345,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-06-03T06:48:27.595260",
+    "activity": "api_call",
+    "data": {
+      "prompt_length": 6176,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "pending"
+  },
+  {
+    "timestamp": "2026-06-03T06:48:28.944709",
+    "activity": "api_response",
+    "data": {
+      "response_length": 1312,
+      "model": "llama-3.3-70b-versatile"
+    },
+    "status": "success"
+  }
+]

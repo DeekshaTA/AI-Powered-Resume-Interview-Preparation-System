@@ -1,0 +1,95 @@
+.ats-score h1 {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 36px;
+}
+
+.score-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+  justify-content: center;
+}
+
+.score-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.score-value {
+  font-size: 64px;
+  font-weight: bold;
+  color: #333;
+}
+
+.score-max {
+  font-size: 18px;
+  color: #666;
+}
+
+.score-status h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.score-status p {
+  color: #666;
+  font-size: 16px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  padding: 10px;
+  margin: 5px 0;
+  background: #f5f5f5;
+  border-radius: 5px;
+  border-left: 3px solid #667eea;
+}
+
+.list li.issue {
+  border-left-color: #ff9800;
+  background: #fff3e0;
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.keyword-tag {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .score-container {
+    flex-direction: column;
+  }
+
+  .score-circle {
+    width: 150px;
+    height: 150px;
+  }
+
+  .score-value {
+    font-size: 48px;
+  }
+}
